@@ -2,7 +2,10 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  /* Custom Brand Variables appended for UI consistency */
+  --color-text-primary: #0A192F; /* Deep Midnight Blue/Black for Authority text */
+  --color-bg-light: #F3F4F6; /* Off-White/Light Gray background */
+  --color-accent-teal: #2a7eef; /* Primary Accent Color */
 }
 
 @theme inline {
